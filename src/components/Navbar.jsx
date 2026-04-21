@@ -56,7 +56,7 @@ const Navbar = () => {
                         className="flex items-center gap-3 group"
                     >
                         <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-accent to-accent-2 flex items-center justify-center shadow-glow">
-                            <span className="font-display font-bold text-white text-lg">A</span>
+                            <span className="font-display font-bold text-white text-lg">B</span>
                             <span className="absolute inset-0 rounded-xl bg-gradient-to-br from-accent to-accent-2 blur-lg opacity-50 group-hover:opacity-80 transition-opacity"/>
                         </div>
                         <div className="hidden sm:flex flex-col leading-tight">

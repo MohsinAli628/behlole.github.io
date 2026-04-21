@@ -19,6 +19,7 @@ import {
     cloudtek,
     aksaSds,
     deltaShoppe,
+    elixir,
     mysimplerx,
     vars,
     flexigolf,
@@ -156,8 +157,8 @@ const experiences = [
         company_name: "Elixir Technologies",
         companyMeta: "Enterprise Software · Remote",
         date: "Oct 2025 — Present",
-        badge: {initials: "ET", gradient: "from-[#f97316] to-[#fb7185]"},
-        iconBg: "#f97316",
+        icon: elixir,
+        iconBg: "#ffffff",
         points: [
             "Design and ship scalable software solutions that deliver measurable business value across enterprise product lines.",
             "Lead technical architecture decisions and enforce best practices across the software development lifecycle.",

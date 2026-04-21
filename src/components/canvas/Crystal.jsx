@@ -2,7 +2,6 @@ import React, {Suspense, useEffect, useRef, useState} from "react";
 import {Canvas, useFrame} from "@react-three/fiber";
 import {
     Float,
-    MeshDistortMaterial,
     OrbitControls,
     Sphere,
     Torus,
@@ -36,32 +35,32 @@ const DistortedCrystal = ({reduceMotion}) => {
     });
 
     return (
-        <Float speed={reduceMotion ? 0 : 1.4} rotationIntensity={0.4} floatIntensity={1.2}>
-            <group>
+        <Float speed={reduceMotion ? 0 : 1.4} rotationIntensity={0.4} floatIntensity={1.0}>
+            <group scale={0.85}>
                 <Sphere args={[2.2, 24, 24]}>
                     <meshBasicMaterial color="#7c5cff" transparent opacity={0.04}/>
                 </Sphere>
-                <Icosahedron ref={meshRef} args={[1.45, 2]}>
-                    <MeshDistortMaterial
-                        color="#7c5cff"
-                        emissive="#22d3ee"
-                        emissiveIntensity={0.45}
-                        roughness={0.2}
-                        metalness={0.75}
-                        distort={reduceMotion ? 0 : 0.35}
-                        speed={reduceMotion ? 0 : 1.6}
+                <Icosahedron ref={meshRef} args={[1.35, 0]}>
+                    <meshStandardMaterial
+                        color="#8b6bff"
+                        emissive="#4c2dff"
+                        emissiveIntensity={0.6}
+                        roughness={0.25}
+                        metalness={0.45}
+                        flatShading
                     />
                 </Icosahedron>
-                <Icosahedron ref={innerRef} args={[0.85, 1]}>
+                <Icosahedron ref={innerRef} args={[0.95, 1]}>
                     <meshStandardMaterial
                         color="#22d3ee"
-                        emissive="#7c5cff"
-                        emissiveIntensity={0.6}
+                        emissive="#22d3ee"
+                        emissiveIntensity={1.2}
                         roughness={0}
-                        metalness={1}
+                        metalness={0}
                         wireframe
                         transparent
-                        opacity={0.35}
+                        opacity={0.7}
+                        toneMapped={false}
                     />
                 </Icosahedron>
                 <Torus args={[2.0, 0.012, 16, 80]} rotation={[Math.PI / 2.3, 0, 0]}>
@@ -113,16 +112,16 @@ const CrystalCanvas = () => {
                     alpha: true,
                     powerPreference: "high-performance",
                 }}
-                camera={{position: [0, 0, 6], fov: 35, near: 0.1, far: 200}}
+                camera={{position: [0, 0, 7.5], fov: 32, near: 0.1, far: 200}}
             >
                 <Suspense fallback={<CanvasLoader/>}>
-                    <ambientLight intensity={0.35}/>
-                    <hemisphereLight color="#a78bfa" groundColor="#06070d" intensity={0.6}/>
-                    <directionalLight position={[5, 5, 5]} intensity={1.4} color="#a78bfa"/>
-                    <pointLight position={[-5, -3, -2]} intensity={1.2} color="#22d3ee"/>
-                    <pointLight position={[5, -2, 3]} intensity={0.9} color="#fb7185"/>
+                    <ambientLight intensity={0.6}/>
+                    <hemisphereLight color="#a78bfa" groundColor="#06070d" intensity={0.8}/>
+                    <directionalLight position={[5, 5, 5]} intensity={1.8} color="#a78bfa"/>
+                    <pointLight position={[-5, -3, -2]} intensity={1.4} color="#22d3ee"/>
+                    <pointLight position={[5, -2, 3]} intensity={1.1} color="#fb7185"/>
                     {!mobile && (
-                        <pointLight position={[0, 4, -4]} intensity={0.7} color="#7c5cff"/>
+                        <pointLight position={[0, 4, -4]} intensity={0.9} color="#7c5cff"/>
                     )}
                     <DistortedCrystal reduceMotion={reduceMotion}/>
                     <OrbitControls

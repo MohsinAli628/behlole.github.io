@@ -32,9 +32,9 @@ jobs:
           # EmailJS keys are public-safe (the public key is the actual user-id
           # used by emailjs.send from the browser). Override these in
           # repo Settings → Secrets if you'd rather inject them.
-          VITE_EMAILJS_SERVICE_ID: ${{ secrets.VITE_EMAILJS_SERVICE_ID || 'service_3glc86j' }}
-          VITE_EMAILJS_TEMPLATE_ID: ${{ secrets.VITE_EMAILJS_TEMPLATE_ID || 'template_iuj2rqh' }}
-          VITE_EMAILJS_PUBLIC_KEY: ${{ secrets.VITE_EMAILJS_PUBLIC_KEY || 'nRz_O_phE1P-q8WeT' }}
+          VITE_EMAILJS_SERVICE_ID: ${{ secrets.VITE_EMAILJS_SERVICE_ID || 'service_kfy6s4m' }}
+          VITE_EMAILJS_TEMPLATE_ID: ${{ secrets.VITE_EMAILJS_TEMPLATE_ID || 'template_zu7gxsl' }}
+          VITE_EMAILJS_PUBLIC_KEY: ${{ secrets.VITE_EMAILJS_PUBLIC_KEY || 'aFCNmuREqibzGvgcg' }}
           VITE_CONTACT_EMAIL: behloleaqil@gmail.com
         run: npm run build
 

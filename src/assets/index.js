@@ -32,6 +32,7 @@ import tripguide from "./tripguide.png";
 import cloudtek from './company/cloudtek.jpeg';
 import aksaSds from './company/aksa-sds.png';
 import deltaShoppe from './company/deltashoppe.jpeg';
+import elixir from './company/elixir.svg';
 
 import java from './tech/java.png';
 import angular from './tech/angular.png';
@@ -79,6 +80,7 @@ export {
     cloudtek,
     aksaSds,
     deltaShoppe,
+    elixir,
     java,
     angular,
     laravel,
