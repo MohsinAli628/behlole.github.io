@@ -51,7 +51,7 @@ export const profile = {
         school: "Bahria University, Islamabad",
         years: "",
     },
-    resumeUrl: "#",
+    resumeUrl: "/behlole-aqil-resume.pdf",
 };
 
 export const navLinks = [

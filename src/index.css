@@ -32,6 +32,14 @@ html.lenis, html.lenis body { height: auto; }
   color: #fff;
 }
 
+/* Visible focus rings — only for keyboard users, not mouse clicks */
+*:focus { outline: none; }
+*:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-track { background: #0c0e1a; }

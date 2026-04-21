@@ -1,6 +1,6 @@
 import React from "react";
 import {motion, useReducedMotion} from "framer-motion";
-import {FiArrowDown, FiGithub, FiLinkedin, FiMail} from "react-icons/fi";
+import {FiArrowDown, FiDownload, FiGithub, FiLinkedin, FiMail} from "react-icons/fi";
 import {styles} from "../style.js";
 import {CrystalCanvas} from "./canvas/index.js";
 import {heroStats, profile} from "../constants/index.js";
@@ -101,6 +101,13 @@ const Hero = () => {
                             <FiMail/>
                             Get in touch
                         </a>
+                        {profile.resumeUrl && profile.resumeUrl !== "#" && (
+                            <a href={profile.resumeUrl} target="_blank" rel="noreferrer"
+                               className="btn-magnetic inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-full glass text-white font-medium text-sm sm:text-base hover:bg-white/10 transition-colors">
+                                <FiDownload/>
+                                Resume
+                            </a>
+                        )}
 
                         <div className="flex items-center gap-2 sm:gap-3 sm:ml-2">
                             <a href={profile.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub"

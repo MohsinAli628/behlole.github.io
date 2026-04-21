@@ -2,6 +2,7 @@ import React, {lazy, Suspense} from "react";
 import {BrowserRouter} from "react-router-dom";
 import {About, Cursor, Hero, Navbar, SmoothScroll} from "./components/index.js";
 import LazyVisible from "./components/LazyVisible.jsx";
+import ScrollProgress from "./components/ScrollProgress.jsx";
 
 // Below-fold sections — split into their own chunks via React.lazy, but mounted
 // as soon as React sees them (no IntersectionObserver gating) so they appear
@@ -29,6 +30,7 @@ function App() {
         <BrowserRouter>
             <SmoothScroll/>
             <Cursor/>
+            <ScrollProgress/>
             <div className="relative z-0 bg-primary noise-overlay overflow-x-hidden">
                 <Navbar/>
                 <Hero/>
