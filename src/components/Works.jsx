@@ -106,6 +106,9 @@ const ProjectCard = ({
                             alt={name}
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                             loading="lazy"
+                            decoding="async"
+                            width="1400"
+                            height="875"
                         />
                     )}
                     {/* hover overlay */}

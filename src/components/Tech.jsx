@@ -7,7 +7,7 @@ import {fadeIn, textVariant} from "../utils/motion.js";
 
 const TechChip = ({tech}) => (
     <div className="flex items-center gap-3 px-5 py-3 mx-2 rounded-2xl glass border border-white/5 hover:border-accent/40 hover:bg-accent/5 transition-all duration-300 shrink-0">
-        <img src={tech.icon} alt="" className="w-6 h-6 object-contain opacity-90"/>
+        <img src={tech.icon} alt="" width="24" height="24" loading="lazy" decoding="async" className="w-6 h-6 object-contain opacity-90"/>
         <span className="text-white font-medium text-sm whitespace-nowrap">{tech.name}</span>
     </div>
 );
@@ -31,13 +31,12 @@ const Marquee = ({items, reverse = false, duration = 40}) => (
 // Preferred display order — anything not listed here will still render,
 // just appended at the end (so future additions don't silently disappear).
 const preferredOrder = [
-    "AI / Agentic",
-    "LLMs",
     "Frontend",
     "Backend",
+    "Languages",
     "Data",
     "Cloud & DevOps",
-    "Languages",
+    "AI & Integrations",
 ];
 
 const Tech = () => {
@@ -104,7 +103,7 @@ const Tech = () => {
                                     key={t.name}
                                     className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10"
                                 >
-                                    <img src={t.icon} alt="" className="w-4 h-4 object-contain opacity-80"/>
+                                    <img src={t.icon} alt="" width="16" height="16" loading="lazy" decoding="async" className="w-4 h-4 object-contain opacity-80"/>
                                     <span className="text-xs text-white/90">{t.name}</span>
                                 </div>
                             ))}

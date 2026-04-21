@@ -60,7 +60,7 @@ const Navbar = () => {
                             <span className="absolute inset-0 rounded-xl bg-gradient-to-br from-accent to-accent-2 blur-lg opacity-50 group-hover:opacity-80 transition-opacity"/>
                         </div>
                         <div className="hidden sm:flex flex-col leading-tight">
-                            <span className="font-display font-semibold text-white text-[15px]">{profile.name}</span>
+                            <span className="font-display font-semibold text-white text-[15px]">{profile.firstName} {profile.lastName}</span>
                             <span className="text-[11px] text-muted font-mono uppercase tracking-wider">{profile.role}</span>
                         </div>
                     </a>

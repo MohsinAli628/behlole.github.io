@@ -17,13 +17,18 @@ export default defineConfig({
                 // `Cannot read properties of undefined (reading 'useLayoutEffect')`.
                 manualChunks: (id) => {
                     if (!id.includes("node_modules")) return;
+                    // Keep three core and @react-three in one chunk — drei
+                    // re-exports types from @react-three/fiber so splitting
+                    // across chunks breaks interop.
                     if (id.includes("three") || id.includes("@react-three")) return "vendor-three";
                     if (id.includes("framer-motion")) return "vendor-motion";
                     if (id.includes("react-icons")) return "vendor-icons";
                     if (id.includes("lenis")) return "vendor-lenis";
                     if (id.includes("@emailjs")) return "vendor-email";
+                    if (id.includes("react-vertical-timeline")) return "vendor-timeline";
                     // Everything else (React, react-dom, react-router,
-                    // react-vertical-timeline, helpers, etc) goes to main.
+                    // helpers, etc) stays in main to preserve default-export
+                    // interop across chunks.
                     return undefined;
                 },
             },

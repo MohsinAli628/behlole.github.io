@@ -55,6 +55,10 @@ const ExperienceCard = ({experience}) => {
                             className="w-[60%] h-[60%] object-contain rounded-md"
                             src={experience.icon}
                             alt={experience.company_name}
+                            width="48"
+                            height="48"
+                            loading="lazy"
+                            decoding="async"
                         />
                     </div>
                 )

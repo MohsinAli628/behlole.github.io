@@ -35,7 +35,7 @@ export const profile = {
     lastName: "Aqil.",
     role: "Senior Software Engineer · Full-Stack",
     tagline:
-        "I'm a full-stack engineer with 8+ years shipping enterprise applications, financial platforms and branchless banking systems — across Angular, React, Next.js, Node.js and Spring Boot, at scale.",
+        "Full-stack engineer · 8+ years shipping enterprise apps, financial platforms and branchless-banking systems — schema to screen, at scale.",
     location: "Rawalpindi, Pakistan",
     availability: "Open to remote & relocation — globally",
     email: "behloleaqil@gmail.com",
@@ -93,7 +93,7 @@ const services = [
     },
 ];
 
-// Tech grouped by category — expanded for the real resume
+// Tech grouped by category — curated from the resume's active stack.
 const technologies = [
     // Languages
     {name: "Java", icon: java, category: "Languages"},
@@ -101,7 +101,6 @@ const technologies = [
     {name: "JavaScript", icon: creator, category: "Languages"},
     {name: "PHP", icon: laravel, category: "Languages"},
     {name: "Python", icon: creator, category: "Languages"},
-    {name: "Kotlin", icon: backend, category: "Languages"},
     {name: "SQL", icon: postgresql, category: "Languages"},
     {name: "GraphQL", icon: backend, category: "Languages"},
 
@@ -109,17 +108,13 @@ const technologies = [
     {name: "Angular", icon: angular, category: "Frontend"},
     {name: "React.js", icon: reactjs, category: "Frontend"},
     {name: "Next.js", icon: nextjs, category: "Frontend"},
-    {name: "Vue.js", icon: web, category: "Frontend"},
     {name: "Tailwind CSS", icon: tailwind, category: "Frontend"},
     {name: "Redux / RxJS", icon: redux, category: "Frontend"},
-    {name: "React Query", icon: reactjs, category: "Frontend"},
 
     // Backend
     {name: "Node.js", icon: nodejs, category: "Backend"},
-    {name: "NestJS", icon: nodejs, category: "Backend"},
     {name: "Express.js", icon: nodejs, category: "Backend"},
     {name: "Spring Boot", icon: java, category: "Backend"},
-    {name: "Spring Cloud", icon: java, category: "Backend"},
     {name: "Spring Security", icon: java, category: "Backend"},
     {name: "Laravel / Lumen", icon: laravel, category: "Backend"},
 
@@ -129,25 +124,21 @@ const technologies = [
     {name: "MySQL", icon: postgresql, category: "Data"},
     {name: "Redis", icon: backend, category: "Data"},
     {name: "CouchDB / RxDB", icon: mongodb, category: "Data"},
-    {name: "Apache Kafka", icon: backend, category: "Data"},
-    {name: "RabbitMQ", icon: backend, category: "Data"},
+    {name: "Kafka / RabbitMQ", icon: backend, category: "Data"},
 
     // Cloud / DevOps
     {name: "AWS", icon: backend, category: "Cloud & DevOps"},
     {name: "Azure", icon: backend, category: "Cloud & DevOps"},
-    {name: "GCP", icon: backend, category: "Cloud & DevOps"},
     {name: "Docker", icon: docker, category: "Cloud & DevOps"},
     {name: "Kubernetes", icon: docker, category: "Cloud & DevOps"},
-    {name: "Terraform", icon: docker, category: "Cloud & DevOps"},
     {name: "GitHub Actions", icon: git, category: "Cloud & DevOps"},
-    {name: "Jenkins", icon: git, category: "Cloud & DevOps"},
+    {name: "Git", icon: git, category: "Cloud & DevOps"},
 
     // AI / Integrations
     {name: "LangChain", icon: creator, category: "AI & Integrations"},
     {name: "OpenAI API", icon: creator, category: "AI & Integrations"},
     {name: "Anthropic Claude", icon: creator, category: "AI & Integrations"},
-    {name: "WebSocket / Socket.io", icon: backend, category: "AI & Integrations"},
-    {name: "JWT / OAuth2", icon: backend, category: "AI & Integrations"},
+    {name: "WebSocket", icon: backend, category: "AI & Integrations"},
 ];
 
 // === Experiences — from resume ===
@@ -160,13 +151,11 @@ const experiences = [
         icon: elixir,
         iconBg: "#ffffff",
         points: [
-            "Design and ship scalable software solutions that deliver measurable business value across enterprise product lines.",
-            "Lead technical architecture decisions and enforce best practices across the software development lifecycle.",
-            "Mentor junior developers, run code reviews and raise the engineering-excellence bar across the team.",
-            "Collaborate with cross-functional teams to translate complex requirements into efficient, maintainable solutions.",
-            "Architect robust systems using modern technologies and development methodologies.",
-            "Optimize system performance, enhance UX and enforce code quality through comprehensive automated testing.",
-            "Track emerging technologies and industry trends to drive innovation inside the product.",
+            "Design and ship scalable software solutions delivering measurable business value across enterprise product lines.",
+            "Lead technical architecture decisions and enforce best practices across the SDLC.",
+            "Mentor junior developers, run code reviews and raise the engineering-excellence bar.",
+            "Architect robust systems with modern technologies, then optimize performance, UX and code quality through rigorous automated testing.",
+            "Track emerging tech and industry trends — translate them into real product wins.",
         ],
         stack: ["Java", "Spring Boot", "TypeScript", "Angular", "React", "PostgreSQL", "Docker", "Kubernetes"],
     },
@@ -178,14 +167,11 @@ const experiences = [
         icon: cloudtek,
         iconBg: "#ffffff",
         points: [
-            "Designed, built and maintained complex web applications with Node.js, Angular, Spring Boot, Spring Security, React.js, GraphQL, RxDB, REST, PostgreSQL and CouchDB.",
-            "Conducted code training and PR reviews to lock in code quality and consistency across the development team.",
-            "Managed a team of developers — guidance, support and delivery across multiple concurrent projects.",
-            "Facilitated Scrum, Kanban and Agile ceremonies for efficient planning, execution and delivery.",
-            "Partnered with cross-functional teams to identify and implement technical solutions to complex business problems.",
-            "Analyzed user requirements and designed efficient, user-friendly interfaces that optimized user experience.",
-            "Maintained comprehensive documentation of software design and codebase for long-term maintenance and scalability.",
-            "Ran testing and debugging loops to ship high-quality, error-free code.",
+            "Built complex enterprise web apps on Node.js, Angular, React, Spring Boot / Spring Security, GraphQL, RxDB, PostgreSQL and CouchDB.",
+            "Led a dev team — delivery, guidance, code training and rigorous PR review — for multiple concurrent projects.",
+            "Facilitated Scrum / Kanban / Agile ceremonies for efficient planning and delivery.",
+            "Partnered with cross-functional teams to translate ambiguous problems into concrete, maintainable solutions.",
+            "Owned testing, debugging and user-friendly UI design end-to-end.",
         ],
         stack: ["Node.js", "Angular", "React.js", "Spring Boot", "Spring Security", "GraphQL", "RxDB", "PostgreSQL", "CouchDB"],
     },
@@ -197,14 +183,11 @@ const experiences = [
         icon: aksaSds,
         iconBg: "#e6dedd",
         points: [
-            "Developed and maintained branchless-banking applications on the MEAN stack (MongoDB, Express, AngularJS, Node.js) for clients including EasyPaisa and JazzCash — Pakistan's largest mobile-wallet platforms.",
-            "Designed and implemented microservices architecture to improve scalability and maintainability of the banking backbone.",
-            "Shipped the TPL Trakker maps application, using Leaflet.js to build customized maps for FoodPanda — an alternative to Google Maps tuned for food-delivery routing.",
-            "Contributed to Zarai Taraqiati Bank Limited (ZTBL), an agricultural-banking platform built on Angular.",
-            "Built interactive data visualizations with D3.js, Leaflet.js and Three.js to turn operational data into product surfaces.",
-            "Ran unit and integration testing with Jest to guarantee high-quality, error-free code.",
-            "Collaborated cross-functionally to translate ambiguous business problems into concrete technical solutions.",
-            "Maintained comprehensive design and code documentation for maintenance and future scalability.",
+            "Built branchless-banking apps on the MEAN stack for EasyPaisa and JazzCash — Pakistan's largest mobile wallets.",
+            "Designed microservices architecture to improve scalability and maintainability of the banking backbone.",
+            "Shipped TPL Trakker maps with Leaflet.js — a FoodPanda-tuned alternative to Google Maps for delivery routing.",
+            "Contributed to Zarai Taraqiati Bank Limited (ZTBL), an agricultural-banking platform on Angular.",
+            "Built interactive data visualizations with D3.js, Leaflet.js and Three.js; ran unit & integration tests with Jest.",
         ],
         stack: ["Angular", "Node.js", "Express", "MongoDB", "Leaflet.js", "D3.js", "Three.js", "Jest", "Microservices"],
     },
@@ -216,16 +199,11 @@ const experiences = [
         icon: deltaShoppe,
         iconBg: "#ffffff",
         points: [
-            "Developed and maintained web applications using Laravel and Lumen for backend APIs, and Blade templates on the frontend.",
-            "Collaborated with designers, product managers and fellow developers to deliver high-quality products on time.",
-            "Participated in code reviews to lock in code quality and maintainability.",
-            "Built responsive, mobile-friendly web applications offering a seamless experience across devices.",
-            "Integrated third-party APIs and libraries to extend the functionality of web applications.",
-            "Optimized legacy systems — tuned MySQL queries and relational schemas carrying millions of records; latency dropped significantly.",
+            "Built and maintained web applications on Laravel, Lumen and Blade — with responsive, mobile-first UX.",
+            "Optimized legacy MySQL schemas across millions of rows — meaningful latency drops, clean migrations.",
             "Integrated Google Maps into MySimpleRx, a pharmacy-coupon web application.",
-            "Developed microservices architecture for branchless banking applications — contributed early to EasyPaisa and JazzCash.",
-            "Worked on TPL Trakker maps with Leaflet.js, producing FoodPanda's custom map layers.",
-            "Shipped financial web applications such as VARS and MySimpleRx.",
+            "Contributed early to branchless-banking microservices for EasyPaisa and JazzCash.",
+            "Shipped TPL Trakker's FoodPanda map layers (Leaflet.js), plus VARS and MySimpleRx finance apps.",
         ],
         stack: ["PHP", "Laravel", "Lumen", "MySQL", "Blade", "Google Maps", "Leaflet.js", "Git"],
     },
@@ -352,7 +330,7 @@ const projects = [
 const testimonials = [
     {
         testimonial:
-            "Behlole is a web-app wizard. He delivered on time and I'll be looking forward to hiring him again. Impressed with his grip on the technicalities of the dev stack he works in.",
+            "Behlole is a web-app wizard. Delivered on time and I'll be looking forward to hiring him again. Impressed with his grip on the technicalities of the dev stack he works in.",
         name: "Areeb Ali",
         designation: "Client",
         company: "Fiverr",
@@ -368,14 +346,6 @@ const testimonials = [
     },
     {
         testimonial:
-            "Very perfect. Made the right choice working with him — thanks for the good work. Highly recommended.",
-        name: "Lerthert",
-        designation: "Client",
-        company: "Fiverr",
-        image: "https://randomuser.me/api/portraits/men/4.jpg",
-    },
-    {
-        testimonial:
             "Amazing delivery and before time! Kind, friendly and helpful — would order again. Thank you.",
         name: "secretdoctor",
         designation: "Client",
@@ -384,23 +354,15 @@ const testimonials = [
     },
     {
         testimonial:
-            "Made my 3rd order with him — he's so friendly. Mostly recommended.",
-        name: "mrhazwansalam",
+            "Very perfect. Made the right choice working with him — thanks for the good work. Highly recommended.",
+        name: "Lerthert",
         designation: "Client",
         company: "Fiverr",
-        image: "https://randomuser.me/api/portraits/men/8.jpg",
+        image: "https://randomuser.me/api/portraits/men/4.jpg",
     },
     {
         testimonial:
-            "Just tell him the complete requirements and the guy is good to go. I ordered a theme integration in Angular and delivery was fine enough.",
-        name: "usamaabrar22",
-        designation: "Client",
-        company: "Fiverr",
-        image: "https://randomuser.me/api/portraits/men/9.jpg",
-    },
-    {
-        testimonial:
-            "Wonderful experience. As a freelancer I'd recommend Behlole — my work was done before time and he has a beautiful way of conversation. Will give him another order soon.",
+            "Wonderful experience. As a freelancer I'd recommend Behlole — work done before time, and a beautiful way of conversation. Will give him another order soon.",
         name: "Ali Imam",
         designation: "Client",
         company: "Fiverr",
@@ -408,11 +370,11 @@ const testimonials = [
     },
     {
         testimonial:
-            "Proactive and professional way of working. Good seller.",
-        name: "DeHypto",
-        designation: "Client",
+            "Made my 3rd order with him — he's so friendly and it's always on point. Mostly recommended.",
+        name: "mrhazwansalam",
+        designation: "Repeat client",
         company: "Fiverr",
-        image: "https://randomuser.me/api/portraits/men/2.jpg",
+        image: "https://randomuser.me/api/portraits/men/8.jpg",
     },
 ];
 

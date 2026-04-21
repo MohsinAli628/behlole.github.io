@@ -21,14 +21,6 @@ import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
 
-import meta from "./company/meta.png";
-import shopify from "./company/shopify.png";
-import starbucks from "./company/starbucks.png";
-import tesla from "./company/tesla.png";
-
-import carrent from "./carrent.png";
-import jobit from "./jobit.png";
-import tripguide from "./tripguide.png";
 import cloudtek from './company/cloudtek.jpeg';
 import aksaSds from './company/aksa-sds.png';
 import deltaShoppe from './company/deltashoppe.jpeg';
@@ -43,7 +35,6 @@ import mysimplerx from './mysimplerx.png';
 import vars from './vars.png';
 import flexigolf from './flexigolf.png';
 import chotok from './chotok.png';
-import portfolio from './portfolio.png';
 import ugap from './ugap.png';
 import edfry from './edfry.png';
 
@@ -70,13 +61,6 @@ export {
     tailwind,
     typescript,
     threejs,
-    meta,
-    shopify,
-    starbucks,
-    tesla,
-    carrent,
-    jobit,
-    tripguide,
     cloudtek,
     aksaSds,
     deltaShoppe,
@@ -89,8 +73,7 @@ export {
     mysimplerx,
     vars,
     flexigolf,
-    portfolio,
     ugap,
     edfry,
-    chotok
+    chotok,
 };

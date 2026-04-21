@@ -38,11 +38,10 @@ const About = () => {
                     Engineer. <span className="text-gradient-accent">AI builder.</span> Mentor.
                 </h2>
                 <p className="mt-5 text-secondary text-[17px] max-w-3xl leading-[30px]">
-                    I'm a full-stack engineer with 8+ years building enterprise applications, financial
-                    platforms and branchless banking systems — shipping on the MEAN stack, Angular, React,
-                    Next.js, Java Spring, Laravel and Lumen. I design microservices architectures, optimize
-                    legacy databases down to millisecond latency, and integrate third-party APIs to extend
-                    web applications. Fluent across Java, TypeScript, PHP and Python on AWS, Azure and GCP.
+                    Full-stack engineer with 8+ years building enterprise apps, financial platforms and
+                    branchless-banking systems. I design microservices, untangle legacy schemas, and ship
+                    on Angular, React, Next.js, Spring Boot and Node.js — with Java, TypeScript, PHP and
+                    Python on AWS and Azure.
                 </p>
             </motion.div>
 
@@ -105,7 +104,7 @@ const About = () => {
                                     key={t.name}
                                     className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 hover:border-accent/50 hover:bg-accent/10 transition-all"
                                 >
-                                    <img src={t.icon} alt="" className="w-4 h-4 object-contain opacity-80"/>
+                                    <img src={t.icon} alt="" width="16" height="16" loading="lazy" decoding="async" className="w-4 h-4 object-contain opacity-80"/>
                                     <span className="text-xs text-white/90 font-medium">{t.name}</span>
                                 </div>
                             ))}
@@ -157,7 +156,7 @@ const About = () => {
                         delay={0.28 + i * 0.05}
                     >
                         <div className="flex flex-col h-full justify-between">
-                            <img src={s.icon} alt="" className="w-10 h-10 object-contain opacity-90"/>
+                            <img src={s.icon} alt="" width="40" height="40" loading="lazy" decoding="async" className="w-10 h-10 object-contain opacity-90"/>
                             <div>
                                 <div className="font-display text-white font-semibold text-base">{s.title}</div>
                                 <div className="text-secondary text-xs mt-1 leading-relaxed">{s.description}</div>

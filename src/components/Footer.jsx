@@ -9,10 +9,10 @@ const Footer = () => {
                 <div className="md:col-span-5">
                     <div className="flex items-center gap-3">
                         <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-accent to-accent-2 flex items-center justify-center shadow-glow">
-                            <span className="font-display font-bold text-white text-lg">A</span>
+                            <span className="font-display font-bold text-white text-lg">B</span>
                         </div>
                         <div>
-                            <div className="font-display font-semibold text-white">{profile.name}</div>
+                            <div className="font-display font-semibold text-white">{profile.firstName} {profile.lastName}</div>
                             <div className="text-xs text-muted font-mono uppercase tracking-wider">{profile.role}</div>
                         </div>
                     </div>
@@ -66,7 +66,7 @@ const Footer = () => {
 
             <div className="border-t border-white/5">
                 <div className="max-w-7xl mx-auto px-6 sm:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
-                    <div>© {new Date().getFullYear()} {profile.name}. Crafted with React, Three.js & care.</div>
+                    <div>© {new Date().getFullYear()} {profile.firstName} {profile.lastName} · Crafted with React, Three.js & care.</div>
                     <div className="font-mono">v2.0 · {profile.location}</div>
                 </div>
             </div>
